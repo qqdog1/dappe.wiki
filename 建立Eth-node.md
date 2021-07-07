@@ -39,6 +39,6 @@ for ropsten
 ### 6. import account  
 若已經有address  
 將pkey存到一個檔案  
-<pre><code>geth import account ./abc.txt</code></pre>  
+<pre><code>geth --datadir . import account ./abc.txt</code></pre>  
 測試環境記得  
-<pre><code>geth --ropsten import account ./abc.txt</code></pre>  
+<pre><code>geth --ropsten --datadir . import account ./abc.txt</code></pre>  

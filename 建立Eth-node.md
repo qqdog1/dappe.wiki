@@ -33,6 +33,6 @@ Address: {0x190E3Ec90C83388D27467C148eDf2Ad14bE7f4bB}</code></pre>
 目前只試過ropsten  
 其他環境應該一樣直接輸入  
 ### 5. run node
-<pre><code>geth --http --http.api eth,web3,debug --http.corsdomain '*' --http.addr 127.0.0.1 --http.port 8545</code></pre>
+<pre><code>geth --http --http.api eth,web3,debug --http.corsdomain '*' --http.addr 127.0.0.1 --http.port 8545 --datadir . console</code></pre>
 for ropsten
-<pre><code>geth --ropsten --http --http.api eth,web3,debug --http.corsdomain '*' --http.addr 127.0.0.1 --http.port 8545</code></pre>
+<pre><code>geth --ropsten --http --http.api eth,web3,debug --http.corsdomain '*' --http.addr 127.0.0.1 --http.port 8545 --datadir . console</code></pre>

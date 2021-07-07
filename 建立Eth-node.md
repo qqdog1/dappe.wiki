@@ -37,7 +37,7 @@ Address: {0x190E3Ec90C83388D27467C148eDf2Ad14bE7f4bB}</code></pre>
 for ropsten
 <pre><code>geth --ropsten --http --http.api db,eth,net,web3,personal,web3,debug --http.corsdomain '*' --http.addr 127.0.0.1 --http.port 8545 --datadir . console</code></pre>
 ### 6. import account  
-若已經有address
+若已經有address  
 不需要執行2,3,4步驟    
 將pkey存到一個檔案  
 <pre><code>geth --datadir . import account ./abc.txt</code></pre>  
